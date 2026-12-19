@@ -52,39 +52,39 @@ The global observability software market is valued at roughly **$3.35B–$4.75B*
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub star count, descending)*
+*(Sorted by GitHub Stars_Count, descending)*
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   **Open-source BI & data exploration platform** (Apache-2.0) with no-code chart building, SQL IDE, lightweight semantic layer, caching, and role-based permissions. **Best for**: data teams wanting highly customizable dashboards on warehouse data—not observability-native.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **CNCF-graduated metrics collection & alerting system** with a dimensional time-series data model and PromQL. Pairs with Grafana for dashboards. **ETR 2026**: Net Score 45%—highest spending momentum alongside Google Cloud Observability.
 
-- **[Grafana (LGTM Stack)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (LGTM Stack)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Open-source visualization layer** (AGPLv3) for metrics, logs, and traces. **Data sources**: 150+ plugins—SQL databases, Loki, Mimir, API, CSV. **Trade-off**: three stores and three query languages (TraceQL, LogQL, PromQL)—cross-signal correlation happens in the dashboard layer, not in one query. **Best for**: teams already living in Grafana wanting flexible dashboards with full control over data location.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **High-performance columnar OLAP database** widely used as the storage and query engine behind modern observability backends (including SigNoz and custom log/trace pipelines). **Best for**: teams building high-volume, real-time telemetry analytics with SQL.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   **Open-source BI tool** (AGPL) with visual query builder, SQL editor, drill-downs, models/metrics, subscriptions, and alerts. **Best for**: business users wanting fast self-service dashboards—not deep infrastructure monitoring.
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   **CNCF-graduated distributed tracing backend**—v2 rebuilt on the OpenTelemetry Collector framework with native OTLP as the canonical wire format. **Storage**: Cassandra, Elasticsearch, OpenSearch, Badger, or in-memory. **Limitation**: **traces only**. **Best for**: teams needing a focused, OTel-native tracing backend with zero license cost.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Single-binary observability platform** (AGPL-3.0) for logs, metrics, traces, and RUM—**Parquet columnar storage** with claimed **up to 140× lower storage cost than ELK**. **Best for**: teams wanting the smallest footprint for observability storage—if AGPL licensing fits.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   **OpenTelemetry-native APM** with traces, metrics, logs, and exceptions in **one ClickHouse columnar backend**. **Unified querying**: PromQL and ClickHouse SQL across all signal types. **OTel Collector is the only ingest path**—no proprietary agents. **Self-hosted**: free via Helm or Docker Compose. **Best for**: teams wanting a unified OTel-native APM on a single backend.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Fast, cost-effective time-series database & monitoring solution** compatible with Prometheus/PromQL and MetricsQL. **Best for**: high-cardinality metrics at scale with lower RAM/disk footprint than standard Prometheus.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Distributed search & analytics engine** (Apache-2.0) forked from Elasticsearch, commonly paired with OpenSearch Dashboards for log analytics, SIEM, and trace analytics. **Best for**: teams wanting an Apache-2.0 ELK alternative.
 
-- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
   **Trace backend** storing traces in object storage (S3, GCS, Azure Blob) and querying with **TraceQL**. **Metrics-generator** produces span metrics and service graphs. **Limitation**: **no UI of its own**—Grafana is required. **Best for**: teams already on Grafana wanting object-storage trace retention.
 
 ---
